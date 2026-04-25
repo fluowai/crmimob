@@ -1,0 +1,15 @@
+{
+  "name": "Imobzy - CRM Imobiliário 360",
+  "description": "Sistema SaaS Multi-tenant completo para imobiliárias urbanas, rurais e loteamentos com IA integrada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "CRM",
+    "AI Agents",
+    "Multi-tenancy",
+    "Website Builder"
+  ]
+}
